@@ -1,21 +1,24 @@
 # Sekundarno trgovanje državnim kuponskim obveznicama Srbije
 
-**Poslednji evidentirani datum trgovanja:** 2026-11-30  
-**Izvorna oznaka ažuriranja:** Last updated 01/12/2026  
+**Poslednji evidentirani datum trgovanja:** 2026-12-01  
+**Izvorna oznaka ažuriranja:** Last updated 02/12/2026  
 **Izvor:** [Uprava za javni dug — zbirni Excel](https://javnidug.gov.rs/static/uploads/Sekundarno%20trgovanje.xlsx)  
-**Obuhvat:** poslednjih 5 datuma sa trgovanjem kuponskim hartijama: 2026-11-30, 2026-11-27, 2026-11-26, 2026-11-25, 2026-11-24.
+**Obuhvat:** poslednjih 5 datuma sa trgovanjem kuponskim hartijama: 2026-12-01, 2026-11-30, 2026-11-27, 2026-11-26, 2026-11-25.
 
 Podaci su **realizovana trgovanja**, ne tekuće kupovne/prodajne kotacije. Ponderisani YTM i cena izračunati su prema ostvarenoj vrednosti trgovanja. RSD i EUR se ne sabiraju.
 
 ## Promet poslednjih pet datuma trgovanja
 
-- **RSD:** 3,488.08 mil. RSD u 10 transakcija.
-- **EUR:** 1,618.9 hilj. EUR u 7 transakcija.
+- **RSD:** 1,772.07 mil. RSD u 7 transakcija.
+- **EUR:** 1,111.4 hilj. EUR u 7 transakcija.
 
 ## Serije — poslednjih pet datuma trgovanja
 
 | Datum | Valuta | Tiker / ISIN | Dospeće | Preostalo | YTM (%) | Cena | Promet | Poslova | Δ YTM prema prethodnom trgovanju iste serije |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
+| 2026-12-01 | RSD | RSOB25212 / `RSMFRSD91606` | 2030-07-30 | 3.7 g. | 5.650 | 9777.26 | 89.50 mil. RSD | 1 | +45.5 bp (2026-11-09) |
+| 2026-12-01 | RSD | RSOB20193 / `RSMFRSD86176` | 2032-08-20 | 5.7 g. | 5.750 | 9523.47 | 23.15 mil. RSD | 1 | +9.0 bp (2026-11-27) |
+| 2026-12-01 | EUR | RSOB24209 / `RSMFRSD36049` | 2027-01-29 | 0.2 g. | 3.296 | 1036.99 | 197.0 hilj. EUR | 1 | -5.1 bp (2026-11-25) |
 | 2026-11-30 | RSD | RSOB25210 / `RSMFRSD34101` | 2035-07-27 | 8.7 g. | 5.043 | 10325.00 | 0.10 mil. RSD | 1 | -65.7 bp (2026-11-24) |
 | 2026-11-27 | RSD | RSOB20193 / `RSMFRSD86176` | 2032-08-20 | 5.7 g. | 5.660 | 9559.45 | 955.95 mil. RSD | 1 | +3.0 bp (2026-11-26) |
 | 2026-11-27 | EUR | RSOB25211 / `RSMFRSD50263` | 2037-07-29 | 10.7 g. | 5.000 | 1016.12 | 13.2 hilj. EUR | 1 | +165.8 bp (2026-11-25) |
@@ -27,21 +30,17 @@ Podaci su **realizovana trgovanja**, ne tekuće kupovne/prodajne kotacije. Ponde
 | 2026-11-25 | EUR | RSOB24209 / `RSMFRSD36049` | 2027-01-29 | 0.2 g. | 3.347 | 1036.33 | 207.3 hilj. EUR | 1 | +4.5 bp (2026-11-12) |
 | 2026-11-25 | EUR | RSOB16145 / `RSMFRSD72374` | 2031-10-21 | 4.9 g. | 3.754 | 1003.29 | 12.0 hilj. EUR | 1 | +74.4 bp (2026-10-02) |
 | 2026-11-25 | EUR | RSOB25211 / `RSMFRSD50263` | 2037-07-29 | 10.7 g. | 3.342 | 1163.00 | 11.6 hilj. EUR | 1 | -145.6 bp (2026-11-23) |
-| 2026-11-24 | RSD | RSOB20193 / `RSMFRSD86176` | 2032-08-20 | 5.7 g. | 5.660 | 9555.75 | 955.58 mil. RSD | 2 | +4.2 bp (2026-11-23) |
-| 2026-11-24 | RSD | RSOB25210 / `RSMFRSD34101` | 2035-07-27 | 8.7 g. | 5.700 | 9866.69 | 838.67 mil. RSD | 1 | -10.0 bp (2026-11-19) |
-| 2026-11-24 | RSD | RSOB18174 / `RSMFRSD55940` | 2028-02-08 | 1.2 g. | 5.099 | 10552.92 | 34.41 mil. RSD | 2 | -10.1 bp (2026-11-20) |
-| 2026-11-24 | EUR | RSOB20191 / `RSMFRSD51436` | 2040-01-31 | 13.2 g. | 3.500 | 1028.49 | 704.5 hilj. EUR | 1 | +5.0 bp (2026-11-23) |
 
 ## Kretanje po ročnosti — poslednjih deset datuma trgovanja
 
 | Valuta | Preostala ročnost | Promet | Poslova | Različitih ISIN | Ponderisani YTM (%) |
 |---|---|---:|---:|---:|---:|
 | EUR | 3–5y | 12.0 hilj. EUR | 1 | 1 | 3.754 |
-| EUR | <1y | 207.3 hilj. EUR | 1 | 1 | 3.347 |
+| EUR | <1y | 404.3 hilj. EUR | 2 | 1 | 3.322 |
 | EUR | >10y | 4,449.7 hilj. EUR | 11 | 3 | 4.260 |
 | RSD | 1–3y | 262.90 mil. RSD | 6 | 1 | 5.291 |
-| RSD | 3–5y | 603.84 mil. RSD | 4 | 1 | 5.611 |
-| RSD | 5–7y | 2,572.74 mil. RSD | 8 | 1 | 5.654 |
+| RSD | 3–5y | 146.71 mil. RSD | 3 | 2 | 5.557 |
+| RSD | 5–7y | 2,595.89 mil. RSD | 9 | 1 | 5.655 |
 | RSD | 7–10y | 1,006.14 mil. RSD | 6 | 1 | 5.716 |
 
 ---
