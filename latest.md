@@ -1,21 +1,26 @@
 # Sekundarno trgovanje državnim kuponskim obveznicama Srbije
 
-**Poslednji evidentirani datum trgovanja:** 2026-12-01  
-**Izvorna oznaka ažuriranja:** Last updated 02/12/2026  
+**Poslednji evidentirani datum trgovanja:** 2026-12-02  
+**Izvorna oznaka ažuriranja:** Last updated 03/12/2026  
 **Izvor:** [Uprava za javni dug — zbirni Excel](https://javnidug.gov.rs/static/uploads/Sekundarno%20trgovanje.xlsx)  
-**Obuhvat:** poslednjih 5 datuma sa trgovanjem kuponskim hartijama: 2026-12-01, 2026-11-30, 2026-11-27, 2026-11-26, 2026-11-25.
+**Obuhvat:** poslednjih 5 datuma sa trgovanjem kuponskim hartijama: 2026-12-02, 2026-12-01, 2026-11-30, 2026-11-27, 2026-11-26.
 
 Podaci su **realizovana trgovanja**, ne tekuće kupovne/prodajne kotacije. Ponderisani YTM i cena izračunati su prema ostvarenoj vrednosti trgovanja. RSD i EUR se ne sabiraju.
 
 ## Promet poslednjih pet datuma trgovanja
 
-- **RSD:** 1,772.07 mil. RSD u 7 transakcija.
-- **EUR:** 1,111.4 hilj. EUR u 7 transakcija.
+- **RSD:** 1,687.40 mil. RSD u 10 transakcija.
+- **EUR:** 1,200.9 hilj. EUR u 4 transakcija.
 
 ## Serije — poslednjih pet datuma trgovanja
 
 | Datum | Valuta | Tiker / ISIN | Dospeće | Preostalo | YTM (%) | Cena | Promet | Poslova | Δ YTM prema prethodnom trgovanju iste serije |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
+| 2026-12-02 | RSD | RSOB20193 / `RSMFRSD86176` | 2032-08-20 | 5.7 g. | 5.950 | 9432.66 | 73.48 mil. RSD | 2 | +20.0 bp (2026-12-01) |
+| 2026-12-02 | RSD | RSOB25210 / `RSMFRSD34101` | 2035-07-27 | 8.6 g. | 6.100 | 9616.50 | 32.98 mil. RSD | 1 | +105.7 bp (2026-11-30) |
+| 2026-12-02 | RSD | RSOB18174 / `RSMFRSD55940` | 2028-02-08 | 1.2 g. | 5.350 | 10536.18 | 32.35 mil. RSD | 1 | -4.0 bp (2026-11-25) |
+| 2026-12-02 | RSD | RSOB25212 / `RSMFRSD91606` | 2030-07-30 | 3.7 g. | 5.430 | 9848.40 | 1.29 mil. RSD | 1 | -22.0 bp (2026-12-01) |
+| 2026-12-02 | EUR | RSOB20191 / `RSMFRSD51436` | 2040-01-31 | 13.2 g. | 3.450 | 1034.50 | 548.3 hilj. EUR | 1 | -5.0 bp (2026-11-26) |
 | 2026-12-01 | RSD | RSOB25212 / `RSMFRSD91606` | 2030-07-30 | 3.7 g. | 5.650 | 9777.26 | 89.50 mil. RSD | 1 | +45.5 bp (2026-11-09) |
 | 2026-12-01 | RSD | RSOB20193 / `RSMFRSD86176` | 2032-08-20 | 5.7 g. | 5.750 | 9523.47 | 23.15 mil. RSD | 1 | +9.0 bp (2026-11-27) |
 | 2026-12-01 | EUR | RSOB24209 / `RSMFRSD36049` | 2027-01-29 | 0.2 g. | 3.296 | 1036.99 | 197.0 hilj. EUR | 1 | -5.1 bp (2026-11-25) |
@@ -24,12 +29,6 @@ Podaci su **realizovana trgovanja**, ne tekuće kupovne/prodajne kotacije. Ponde
 | 2026-11-27 | EUR | RSOB25211 / `RSMFRSD50263` | 2037-07-29 | 10.7 g. | 5.000 | 1016.12 | 13.2 hilj. EUR | 1 | +165.8 bp (2026-11-25) |
 | 2026-11-26 | RSD | RSOB20193 / `RSMFRSD86176` | 2032-08-20 | 5.7 g. | 5.630 | 9572.02 | 478.60 mil. RSD | 1 | -2.0 bp (2026-11-25) |
 | 2026-11-26 | EUR | RSOB20191 / `RSMFRSD51436` | 2040-01-31 | 13.2 g. | 3.500 | 1028.69 | 442.3 hilj. EUR | 1 | +7.0 bp (2026-11-25) |
-| 2026-11-25 | RSD | RSOB20193 / `RSMFRSD86176` | 2032-08-20 | 5.7 g. | 5.650 | 9561.17 | 128.47 mil. RSD | 1 | -1.0 bp (2026-11-24) |
-| 2026-11-25 | RSD | RSOB18174 / `RSMFRSD55940` | 2028-02-08 | 1.2 g. | 5.390 | 10520.92 | 96.30 mil. RSD | 1 | +29.1 bp (2026-11-24) |
-| 2026-11-25 | EUR | RSOB20191 / `RSMFRSD51436` | 2040-01-31 | 13.2 g. | 3.430 | 1035.92 | 227.9 hilj. EUR | 1 | -7.0 bp (2026-11-24) |
-| 2026-11-25 | EUR | RSOB24209 / `RSMFRSD36049` | 2027-01-29 | 0.2 g. | 3.347 | 1036.33 | 207.3 hilj. EUR | 1 | +4.5 bp (2026-11-12) |
-| 2026-11-25 | EUR | RSOB16145 / `RSMFRSD72374` | 2031-10-21 | 4.9 g. | 3.754 | 1003.29 | 12.0 hilj. EUR | 1 | +74.4 bp (2026-10-02) |
-| 2026-11-25 | EUR | RSOB25211 / `RSMFRSD50263` | 2037-07-29 | 10.7 g. | 3.342 | 1163.00 | 11.6 hilj. EUR | 1 | -145.6 bp (2026-11-23) |
 
 ## Kretanje po ročnosti — poslednjih deset datuma trgovanja
 
@@ -37,11 +36,11 @@ Podaci su **realizovana trgovanja**, ne tekuće kupovne/prodajne kotacije. Ponde
 |---|---|---:|---:|---:|---:|
 | EUR | 3–5y | 12.0 hilj. EUR | 1 | 1 | 3.754 |
 | EUR | <1y | 404.3 hilj. EUR | 2 | 1 | 3.322 |
-| EUR | >10y | 4,449.7 hilj. EUR | 11 | 3 | 4.260 |
-| RSD | 1–3y | 262.90 mil. RSD | 6 | 1 | 5.291 |
-| RSD | 3–5y | 146.71 mil. RSD | 3 | 2 | 5.557 |
-| RSD | 5–7y | 2,595.89 mil. RSD | 9 | 1 | 5.655 |
-| RSD | 7–10y | 1,006.14 mil. RSD | 6 | 1 | 5.716 |
+| EUR | >10y | 4,898.6 hilj. EUR | 11 | 3 | 4.186 |
+| RSD | 1–3y | 295.25 mil. RSD | 7 | 1 | 5.297 |
+| RSD | 3–5y | 105.03 mil. RSD | 3 | 2 | 5.641 |
+| RSD | 5–7y | 2,621.69 mil. RSD | 10 | 1 | 5.663 |
+| RSD | 7–10y | 1,019.52 mil. RSD | 6 | 1 | 5.727 |
 
 ---
 
