@@ -1,26 +1,94 @@
 {
   "source_url": "https://javnidug.gov.rs/static/uploads/Sekundarno%20trgovanje.xlsx",
-  "source_label": "Last updated 07/12/2026",
-  "latest_trade_date": "2026-12-04",
+  "source_label": "Last updated 08/12/2026",
+  "latest_trade_date": "2026-12-07",
   "last_five_trading_dates": [
+    "2026-12-07",
     "2026-12-04",
     "2026-12-03",
     "2026-12-02",
-    "2026-12-01",
-    "2026-11-30"
+    "2026-12-01"
   ],
-  "source_transaction_count_coupon_bonds": 23510,
+  "source_transaction_count_coupon_bonds": 23521,
   "last_five_trading_dates_totals": {
     "RSD": {
-      "turnover": 631763090.02,
-      "transactions": 13
+      "turnover": 2271845233.3,
+      "transactions": 19
     },
     "EUR": {
-      "turnover": 2454933.54,
-      "transactions": 5
+      "turnover": 5028973.91,
+      "transactions": 9
     }
   },
   "last_five_trading_dates_series": [
+    {
+      "date": "2026-12-07",
+      "ticker": "RSOB23208",
+      "isin": "RSMFRSD58761",
+      "currency": "RSD",
+      "maturity": "2031-10-26",
+      "remaining_years": 4.884,
+      "bucket": "3–5y",
+      "coupon_pct": 7.000000000000001,
+      "trades": 6,
+      "quantity": 154287.0,
+      "turnover": 1638959885.44,
+      "weighted_ytm_pct": 5.69084,
+      "weighted_price": 10622.97378,
+      "previous_trade_date": "2026-12-04",
+      "yield_change_bp": 0.04
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "RSOB25211",
+      "isin": "RSMFRSD50263",
+      "currency": "EUR",
+      "maturity": "2037-07-29",
+      "remaining_years": 10.642,
+      "bucket": ">10y",
+      "coupon_pct": 5.0,
+      "trades": 3,
+      "quantity": 2049.0,
+      "turnover": 2082420.12,
+      "weighted_ytm_pct": 5.01465,
+      "weighted_price": 1016.3179,
+      "previous_trade_date": "2026-12-03",
+      "yield_change_bp": 21.66
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "RSOB20193",
+      "isin": "RSMFRSD86176",
+      "currency": "RSD",
+      "maturity": "2032-08-20",
+      "remaining_years": 5.703,
+      "bucket": "5–7y",
+      "coupon_pct": 4.5,
+      "trades": 1,
+      "quantity": 128.0,
+      "turnover": 1225507.84,
+      "weighted_ytm_pct": 5.66,
+      "weighted_price": 9574.28,
+      "previous_trade_date": "2026-12-04",
+      "yield_change_bp": -16.0
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "RSOB20191",
+      "isin": "RSMFRSD51436",
+      "currency": "EUR",
+      "maturity": "2040-01-31",
+      "remaining_years": 13.15,
+      "bucket": ">10y",
+      "coupon_pct": 3.5000000000000004,
+      "trades": 1,
+      "quantity": 475.0,
+      "turnover": 491620.25,
+      "weighted_ytm_pct": 3.45,
+      "weighted_price": 1034.99,
+      "previous_trade_date": "2026-12-04",
+      "yield_change_bp": 2.0
+    },
     {
       "date": "2026-12-04",
       "ticker": "RSOB23208",
@@ -275,23 +343,6 @@
       "weighted_price": 1036.99,
       "previous_trade_date": "2026-11-25",
       "yield_change_bp": -5.1
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "RSOB25210",
-      "isin": "RSMFRSD34101",
-      "currency": "RSD",
-      "maturity": "2035-07-27",
-      "remaining_years": 8.654,
-      "bucket": "7–10y",
-      "coupon_pct": 5.25,
-      "trades": 1,
-      "quantity": 10.0,
-      "turnover": 103250.0,
-      "weighted_ytm_pct": 5.043,
-      "weighted_price": 10325.0,
-      "previous_trade_date": "2026-11-24",
-      "yield_change_bp": -65.7
     }
   ],
   "last_ten_trading_dates_maturity_buckets": [
@@ -314,9 +365,9 @@
     {
       "currency": "EUR",
       "bucket": ">10y",
-      "total_turnover": 4323752.59,
-      "transaction_count": 10,
-      "weighted_ytm_pct": 3.96924,
+      "total_turnover": 6040752.36,
+      "transaction_count": 12,
+      "weighted_ytm_pct": 4.22283,
       "distinct_isins": 2
     },
     {
@@ -330,17 +381,17 @@
     {
       "currency": "RSD",
       "bucket": "3–5y",
-      "total_turnover": 325608499.69,
-      "transaction_count": 4,
-      "weighted_ytm_pct": 5.67829,
+      "total_turnover": 1964568385.13,
+      "transaction_count": 10,
+      "weighted_ytm_pct": 5.68876,
       "distinct_isins": 2
     },
     {
       "currency": "RSD",
       "bucket": "5–7y",
-      "total_turnover": 2624384979.89,
-      "transaction_count": 11,
-      "weighted_ytm_pct": 5.66302,
+      "total_turnover": 2619148667.98,
+      "transaction_count": 10,
+      "weighted_ytm_pct": 5.66312,
       "distinct_isins": 1
     },
     {
@@ -353,6 +404,74 @@
     }
   ],
   "last_45_calendar_days_series": [
+    {
+      "date": "2026-12-07",
+      "ticker": "RSOB23208",
+      "isin": "RSMFRSD58761",
+      "currency": "RSD",
+      "maturity": "2031-10-26",
+      "remaining_years": 4.884,
+      "bucket": "3–5y",
+      "coupon_pct": 7.000000000000001,
+      "trades": 6,
+      "quantity": 154287.0,
+      "turnover": 1638959885.44,
+      "weighted_ytm_pct": 5.69084,
+      "weighted_price": 10622.97378,
+      "previous_trade_date": "2026-12-04",
+      "yield_change_bp": 0.04
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "RSOB25211",
+      "isin": "RSMFRSD50263",
+      "currency": "EUR",
+      "maturity": "2037-07-29",
+      "remaining_years": 10.642,
+      "bucket": ">10y",
+      "coupon_pct": 5.0,
+      "trades": 3,
+      "quantity": 2049.0,
+      "turnover": 2082420.12,
+      "weighted_ytm_pct": 5.01465,
+      "weighted_price": 1016.3179,
+      "previous_trade_date": "2026-12-03",
+      "yield_change_bp": 21.66
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "RSOB20193",
+      "isin": "RSMFRSD86176",
+      "currency": "RSD",
+      "maturity": "2032-08-20",
+      "remaining_years": 5.703,
+      "bucket": "5–7y",
+      "coupon_pct": 4.5,
+      "trades": 1,
+      "quantity": 128.0,
+      "turnover": 1225507.84,
+      "weighted_ytm_pct": 5.66,
+      "weighted_price": 9574.28,
+      "previous_trade_date": "2026-12-04",
+      "yield_change_bp": -16.0
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "RSOB20191",
+      "isin": "RSMFRSD51436",
+      "currency": "EUR",
+      "maturity": "2040-01-31",
+      "remaining_years": 13.15,
+      "bucket": ">10y",
+      "coupon_pct": 3.5000000000000004,
+      "trades": 1,
+      "quantity": 475.0,
+      "turnover": 491620.25,
+      "weighted_ytm_pct": 3.45,
+      "weighted_price": 1034.99,
+      "previous_trade_date": "2026-12-04",
+      "yield_change_bp": 2.0
+    },
     {
       "date": "2026-12-04",
       "ticker": "RSOB23208",
@@ -2001,57 +2120,6 @@
       "weighted_price": 9900.0,
       "previous_trade_date": "2026-10-16",
       "yield_change_bp": -71.61
-    },
-    {
-      "date": "2026-10-22",
-      "ticker": "RSOB25210",
-      "isin": "RSMFRSD34101",
-      "currency": "RSD",
-      "maturity": "2035-07-27",
-      "remaining_years": 8.761,
-      "bucket": "7–10y",
-      "coupon_pct": 5.25,
-      "trades": 1,
-      "quantity": 24000.0,
-      "turnover": 238743600.0,
-      "weighted_ytm_pct": 5.505,
-      "weighted_price": 9947.65,
-      "previous_trade_date": "2026-10-15",
-      "yield_change_bp": 4.5
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "RSOB18174",
-      "isin": "RSMFRSD55940",
-      "currency": "RSD",
-      "maturity": "2028-02-08",
-      "remaining_years": 1.303,
-      "bucket": "1–3y",
-      "coupon_pct": 5.875,
-      "trades": 1,
-      "quantity": 101355.0,
-      "turnover": 1064312638.2,
-      "weighted_ytm_pct": 5.12,
-      "weighted_price": 10500.84,
-      "previous_trade_date": "2026-10-14",
-      "yield_change_bp": -3.0
-    },
-    {
-      "date": "2026-10-20",
-      "ticker": "RSOB24209",
-      "isin": "RSMFRSD36049",
-      "currency": "EUR",
-      "maturity": "2027-01-29",
-      "remaining_years": 0.277,
-      "bucket": "<1y",
-      "coupon_pct": 4.25,
-      "trades": 1,
-      "quantity": 30000.0,
-      "turnover": 30991200.0,
-      "weighted_ytm_pct": 3.399,
-      "weighted_price": 1033.04,
-      "previous_trade_date": "2026-07-20",
-      "yield_change_bp": -85.1
     }
   ]
 }
