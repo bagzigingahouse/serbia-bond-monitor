@@ -1,7 +1,7 @@
 # Sekundarno trgovanje državnim kuponskim obveznicama Srbije
 
 **Poslednji evidentirani datum trgovanja:** 2026-12-08  
-**Izvorna oznaka ažuriranja:** Last updated 09/12/2026  
+**Izvorna oznaka ažuriranja:** Last updated 10/12/2026  
 **Izvor:** [Uprava za javni dug — zbirni Excel](https://javnidug.gov.rs/static/uploads/Sekundarno%20trgovanje.xlsx)  
 **Obuhvat:** poslednjih 5 datuma sa trgovanjem kuponskim hartijama: 2026-12-08, 2026-12-07, 2026-12-04, 2026-12-03, 2026-12-02.
 
